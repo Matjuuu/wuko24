@@ -12,3 +12,7 @@
 /wp-login.php            /                                            301
 /sitemap_index.xml       /sitemap-index.xml                           301
 /wp-sitemap.xml          /sitemap-index.xml                           301
+
+# Krótki link do wystawiania opinii w Google (SMS po zleceniu, kod QR)
+/opinia    https://search.google.com/local/writereview?placeid=ChIJixWtZLLHGkcR9WcnbhSLkOA   302
+/opinia/   https://search.google.com/local/writereview?placeid=ChIJixWtZLLHGkcR9WcnbhSLkOA   302

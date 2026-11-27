@@ -26,11 +26,14 @@ export const site = {
     country: 'PL',
   },
   // TODO: współrzędne pinezki z Google Maps (prawy klik na pinezce → skopiuj liczby)
-  geo: null as null | { lat: number; lng: number },
+  geo: { lat: 51.75713, lng: 18.089518 } as null | { lat: number; lng: number },
 
   mapsUrl: 'https://goo.gl/maps/jT5fXWRQ28MzUkF39',
-  // Link do wizytówki Google (opinie). Docelowo podmień na stały link z GBP.
-  googleProfileUrl: 'https://share.google/hqIdUTptdPIcCQcMo',
+  // Wizytówka w Mapach Google (place_id). Ten sam identyfikator jest w linku do wystawiania opinii.
+  googlePlaceId: 'ChIJixWtZLLHGkcR9WcnbhSLkOA',
+  googleProfileUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJixWtZLLHGkcR9WcnbhSLkOA',
+  // Krótki link do wystawienia opinii (przekierowanie w public/_redirects) – do SMS-ów i kodu QR
+  reviewPath: '/opinia/',
   // TODO: Facebook, Oferteo, Fixly itd. – każdy profil z tym samym NAP wzmacnia lokalną widoczność
   sameAs: [] as string[],
 
