@@ -5,7 +5,7 @@ import { areas } from '../data/areas';
 import { posts } from '../data/posts';
 import { homeFaq } from '../data/content';
 
-// llms.txt – zwięzłe podsumowanie firmy w Markdownie dla modeli językowych (llmstxt.org)
+// llms.txt, zwięzłe podsumowanie firmy w Markdownie dla modeli językowych (llmstxt.org)
 export const GET: APIRoute = () => {
   const u = (p: string) => `${site.url}${p}`;
   const body = `# ${site.name}
@@ -38,6 +38,7 @@ ${posts.map((p) => `- [${p.title}](${u(`/blog/${p.slug}/`)}): ${p.description}`)
 
 ## Opcjonalne
 
+- [Realizacje ze zdjęciami](${u('/realizacje/')})
 - [Kontakt](${u('/kontakt/')})
 - [Opinie w Google](${site.googleProfileUrl})
 `;

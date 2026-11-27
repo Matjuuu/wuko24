@@ -7,7 +7,7 @@ export type Area = {
   intro: string[];
 };
 
-// Strony lokalne. Treść ma być konkretna dla miasta – nie kopiuj jednej strony
+// Strony lokalne. Treść ma być konkretna dla miasta, nie kopiuj jednej strony
 // z podmienioną nazwą, bo Google traktuje to jako doorway pages.
 export const areas: Area[] = [
   {

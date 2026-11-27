@@ -6,7 +6,7 @@ export type Service = {
   h1: string;
   title: string; // <title>, do ~60 znaków
   description: string; // meta description, do ~155 znaków
-  lead: string; // pierwsze zdanie – bezpośrednia odpowiedź (cytowana przez AI i Google)
+  lead: string; // pierwsze zdanie, bezpośrednia odpowiedź (cytowana przez AI i Google)
   facts: { label: string; value: string }[];
   sections: { h2: string; body?: string[]; list?: string[] }[];
   faq: Faq[];
@@ -78,7 +78,7 @@ export const services: Service[] = [
   {
     slug: 'udraznianie-rur-spirala',
     name: 'Udrażnianie rur spiralą',
-    h1: 'Mechaniczne udrażnianie rur spiralą elektryczną – Kalisz i Ostrów',
+    h1: 'Mechaniczne udrażnianie rur spiralą elektryczną, Kalisz i Ostrów',
     title: 'Udrażnianie rur spiralą Kalisz, Ostrów | WC, zlew, pion',
     description:
       'Zapchana toaleta, zlew, brodzik, pion lub rynna? Udrażniamy rury spiralą elektryczną w Kaliszu, Ostrowie Wlkp. i okolicach. Przyjazd całą dobę.',
@@ -123,7 +123,7 @@ export const services: Service[] = [
   {
     slug: 'inspekcja-kamera',
     name: 'Inspekcja kamerą',
-    h1: 'Inspekcja kanalizacji kamerą – Kalisz i okolice',
+    h1: 'Inspekcja kanalizacji kamerą, Kalisz i okolice',
     title: 'Inspekcja kamerą kanalizacji Kalisz, Ostrów Wlkp.',
     description:
       'Sprawdzamy kanalizację kamerą inspekcyjną: przyczyna nawracających zatorów, pęknięcia, korzenie, odbiór nowej instalacji. Kalisz, Ostrów Wlkp.',
@@ -144,6 +144,12 @@ export const services: Service[] = [
           'kupujesz dom lub mieszkanie i chcesz znać stan kanalizacji',
           'odbierasz nową instalację w budynku',
           'po czyszczeniu WUKO chcesz sprawdzić, czy rura jest czysta na całej długości',
+        ],
+      },
+      {
+        h2: 'Zadymianie kanalizacji',
+        body: [
+          'Gdy z kanalizacji czuć zapach, a kamera nie pokazuje przyczyny, wpuszczamy do instalacji dym. Wydobywa się w miejscach nieszczelności: przy pękniętej rurze, nieszczelnym połączeniu albo pokrywie studzienki. Tak szybko znajdujemy miejsce przecieku bez rozkopywania terenu.',
         ],
       },
       {
@@ -183,7 +189,7 @@ export const services: Service[] = [
           'Zakręć główny zawór wody (zwykle przy wodomierzu).',
           'Jeśli woda leje się w pobliżu gniazdek lub urządzeń, wyłącz prąd w tym obwodzie.',
           'Czujesz gaz? Zakręć kurek gazu, otwórz okna, nie używaj ognia ani włączników, wyjdź z budynku i dzwoń pod 992 (pogotowie gazowe).',
-          'Zrób kilka zdjęć – przydadzą się do ubezpieczenia.',
+          'Zrób kilka zdjęć, przydadzą się do ubezpieczenia.',
         ],
       },
       {
@@ -217,7 +223,7 @@ export const services: Service[] = [
   {
     slug: 'instalacje-wod-kan-gaz-co',
     name: 'Instalacje wodne, gazowe, CO',
-    h1: 'Instalacje wodne, gazowe i centralnego ogrzewania – Kalisz i okolice',
+    h1: 'Instalacje wodne, gazowe i centralnego ogrzewania, Kalisz i okolice',
     title: 'Hydraulik Kalisz: instalacje wodne, gazowe, CO',
     description:
       'Montaż i wymiana instalacji wodnych, gazowych i CO, przeglądy gazowe, próby szczelności, montaż armatury. Domy, mieszkania i firmy w Kaliszu i Ostrowie.',
@@ -240,6 +246,9 @@ export const services: Service[] = [
           'odbiory i kontrola instalacji w nowych budynkach',
           'montaż wodomierzy, filtrów, baterii, stelaży podtynkowych WC',
           'naprawa kranów, zaworów, nieszczelności, piecyków i kotłów',
+          'serwis i czyszczenie kotłów gazowych',
+          'wykrywanie nieszczelności instalacji gazowej detektorem gazu i ich usuwanie',
+          'wymiana zaworów bezpieczeństwa i naczyń przeponowych',
           'ogrzewanie podłogowe',
         ],
       },
@@ -265,7 +274,7 @@ export const services: Service[] = [
   {
     slug: 'pompy-ciepla-klimatyzacja',
     name: 'Pompy ciepła i klimatyzacja',
-    h1: 'Pompy ciepła i klimatyzacja – montaż i pomoc w dotacjach',
+    h1: 'Pompy ciepła i klimatyzacja: montaż i pomoc w dotacjach',
     title: 'Pompy ciepła, klimatyzacja Kalisz | pomoc w dotacjach',
     description:
       'Montaż pomp ciepła i klimatyzacji w Kaliszu, Ostrowie Wlkp. i okolicach. Doradzamy w sprawie dotacji, m.in. programu Czyste Powietrze.',

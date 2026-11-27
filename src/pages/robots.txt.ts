@@ -1,7 +1,7 @@
 import type { APIRoute } from 'astro';
 import { site } from '../config/site';
 
-// Wpuszczamy wyszukiwarki i boty AI (ChatGPT, Claude, Perplexity, Gemini) –
+// Wpuszczamy wyszukiwarki i boty AI (ChatGPT, Claude, Perplexity, Gemini) -
 // chcemy, żeby firma była cytowana w odpowiedziach asystentów.
 export const GET: APIRoute = () =>
   new Response(

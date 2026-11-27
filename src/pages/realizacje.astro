@@ -1,0 +1,54 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import Gallery from '../components/Gallery.astro';
+import CallBlock from '../components/CallBlock.astro';
+import { photoGroups } from '../data/photos';
+import { breadcrumbSchema, BUSINESS_ID } from '../lib/schema';
+
+const crumbs = [
+  { name: 'Strona główna', href: '/' },
+  { name: 'Realizacje', href: '/realizacje/' },
+];
+const page = {
+  '@type': 'CollectionPage',
+  name: 'Realizacje: udrażnianie kanalizacji, gaz, serwis instalacji',
+  about: { '@id': BUSINESS_ID },
+};
+---
+<Base
+  title="Realizacje: udrażnianie kanalizacji, gaz, kotły | Kalisz"
+  description="Zdjęcia z naszych zleceń: udrażnianie kanalizacji spiralą, zadymianie kanalizacji, usuwanie nieszczelności gazu, serwis kotłów gazowych i wymiana elementów instalacji."
+  schema={[breadcrumbSchema(crumbs), page]}
+>
+  <Crumbs items={crumbs} />
+  <header class="wrap page-head">
+    <h1>Realizacje</h1>
+    <p class="lead prose">Zdjęcia z naszych zleceń w Kaliszu, Ostrowie Wielkopolskim i okolicach. Pokazujemy, co wyciągamy z rur i jak wygląda instalacja przed naprawą i po niej.</p>
+    <nav class="jump" aria-label="Rodzaje prac">
+      <ul>{photoGroups.map((g) => <li><a href={`#${g.id}`}>{g.title}</a></li>)}</ul>
+    </nav>
+  </header>
+
+  {photoGroups.map((g, i) => (
+    <section id={g.id} class:list={['section', { 'section-tint': i % 2 === 0 }]}>
+      <div class="wrap">
+        <h2>{g.title}</h2>
+        <p class="prose">{g.text}</p>
+        <Gallery photos={g.photos} />
+        {g.link && <p class="more"><a href={g.link.href}>{g.link.label}: więcej o usłudze</a></p>}
+      </div>
+    </section>
+  ))}
+
+  <CallBlock />
+</Base>
+
+<style>
+  .section h2 { margin-top: 0; }
+  .jump ul { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; max-width: none; margin: 1.2em 0 0; }
+  .jump li { margin: 0; }
+  .jump a { display: inline-block; padding: 8px 12px; border: 2px solid var(--line); border-radius: var(--radius); text-decoration: none; font-weight: 600; color: var(--steel); }
+  .jump a:hover { border-color: var(--steel); }
+  .more { margin: 1.4em 0 0; font-weight: 600; }
+</style>

@@ -9,7 +9,7 @@ export const site = {
   // TODO: pełna nazwa działalności i NIP (stopka, polityka prywatności, schema)
   legalName: '',
   nip: '',
-  // Imię fachowca pojawia się w opiniach klientów – buduje zaufanie
+  // Imię fachowca pojawia się w opiniach klientów, buduje zaufanie
   owner: 'Krzysztof', // TODO: potwierdź / dopisz nazwisko, jeśli chce je pokazać
 
   phones: {
@@ -32,9 +32,9 @@ export const site = {
   // Wizytówka w Mapach Google (place_id). Ten sam identyfikator jest w linku do wystawiania opinii.
   googlePlaceId: 'ChIJixWtZLLHGkcR9WcnbhSLkOA',
   googleProfileUrl: 'https://www.google.com/maps/place/?q=place_id:ChIJixWtZLLHGkcR9WcnbhSLkOA',
-  // Krótki link do wystawienia opinii (przekierowanie w public/_redirects) – do SMS-ów i kodu QR
+  // Krótki link do wystawienia opinii (przekierowanie w public/_redirects), do SMS-ów i kodu QR
   reviewPath: '/opinia/',
-  // TODO: Facebook, Oferteo, Fixly itd. – każdy profil z tym samym NAP wzmacnia lokalną widoczność
+  // TODO: Facebook, Oferteo, Fixly itd., każdy profil z tym samym NAP wzmacnia lokalną widoczność
   sameAs: [] as string[],
 
   hours: 'Całą dobę, 7 dni w tygodniu',

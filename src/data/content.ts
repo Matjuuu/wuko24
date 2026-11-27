@@ -1,6 +1,6 @@
 import type { Faq } from './services';
 
-// Opinie przeniesione z obecnej strony. Nie oznaczamy ich schema Review –
+// Opinie przeniesione z obecnej strony. Nie oznaczamy ich schema Review -
 // Google nie pokazuje gwiazdek dla opinii publikowanych przez firmę na własnej stronie.
 // Gwiazdki i opinie budujemy w Profilu Firmy w Google.
 export const reviews = [

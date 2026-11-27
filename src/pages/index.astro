@@ -4,6 +4,7 @@ import Faq from '../components/Faq.astro';
 import CallBlock from '../components/CallBlock.astro';
 import PhoneIcon from '../components/PhoneIcon.astro';
 import Gallery from '../components/Gallery.astro';
+import { homePicks, findPhoto } from '../data/photos';
 import { site } from '../config/site';
 import { services } from '../data/services';
 import { areas } from '../data/areas';
@@ -19,7 +20,7 @@ const triage = [
 ];
 ---
 <Base
-  title="Udrażnianie kanalizacji WUKO i hydraulik 24/7 – Kalisz, Ostrów Wlkp."
+  title="Udrażnianie kanalizacji WUKO i hydraulik 24/7 | Kalisz, Ostrów Wlkp."
   description="Pogotowie kanalizacyjne i hydrauliczne w Kaliszu i Ostrowie Wielkopolskim. Udrażnianie WUKO, spiralą, kamera, zalania, instalacje. Całą dobę: 793 149 951."
   schema={[faqSchema(homeFaq)]}
 >
@@ -119,7 +120,13 @@ const triage = [
     </div>
   </section>
 
-  <Gallery />
+  <section class="section section-tint" aria-labelledby="realizacje-h">
+    <div class="wrap">
+      <h2 id="realizacje-h">Nasze realizacje</h2>
+      <Gallery photos={homePicks.map(findPhoto)} />
+      <p class="more"><a href="/realizacje/">Zobacz wszystkie realizacje</a></p>
+    </div>
+  </section>
 
   <section class="section">
     <div class="wrap areas">
@@ -195,6 +202,8 @@ const triage = [
   blockquote footer { font-size: var(--s-1); color: var(--muted); }
 
   .areas h2 { margin-top: 0; }
+  #realizacje-h { margin-top: 0; }
+  .more { margin: 1.4em 0 0; font-weight: 600; }
   .area-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }
   .area-links a { display: inline-block; padding: 12px 18px; border: 2px solid var(--steel); border-radius: var(--radius); font-weight: 700; text-decoration: none; color: var(--steel); }
   .area-links a:hover { background: var(--steel); color: #fff; }

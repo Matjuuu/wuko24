@@ -41,7 +41,7 @@ const page = {
       <h2 class="first">Usługi {a.locative}</h2>
       <ul class="list">
         {services.map((s) => (
-          <li><a href={`/uslugi/${s.slug}/`}><strong>{s.name}</strong></a> – {s.facts[0].value}</li>
+          <li><a href={`/uslugi/${s.slug}/`}><strong>{s.name}</strong></a>: {s.facts[0].value}</li>
         ))}
       </ul>
     </div>
