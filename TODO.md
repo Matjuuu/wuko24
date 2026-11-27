@@ -17,9 +17,9 @@
 
 ## Zdjęcia
 Serwer starej strony blokował pobieranie, więc zdjęć nie ma w projekcie.
-- [ ] Pobierz z WordPressa `wp-content/uploads/2023/07` i `2023/08` (auto WUKO, realizacje)
-- [ ] Zmniejsz do ~1600 px, zapisz jako .webp w `public/images/realizacje/`
-- [ ] Dopisz do `photos` w site.ts z konkretnym alt, np. „Czyszczenie kanalizacji WUKO w bloku w Kaliszu”
+- [ ] Stare zdjęcia: `wp-content/uploads/2023/07` i `2023/08` na starym hostingu (FTP 91.236.131.43)
+- [ ] Wrzuć pliki do `src/assets/realizacje/` (pełna rozdzielczość, strona sama zrobi WebP)
+- [ ] Dopisz opis w `src/data/photos.ts`, np. „Czyszczenie kanalizacji WUKO w bloku w Kaliszu”
 - [ ] Najlepiej nowe zdjęcia: auto z oznakowaniem, Krzysztof przy pracy – twarz fachowca sprzedaje
 
 ## Poza stroną (największy wpływ na lokalne wyniki)

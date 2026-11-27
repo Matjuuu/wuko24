@@ -14,7 +14,8 @@ npm run build    # gotowa strona w dist/
 
 | Co zmieniasz | Plik |
 |---|---|
-| Nazwa, telefony, adres, NIP, geo, miejscowości, zdjęcia | `src/config/site.ts` |
+| Nazwa, telefony, adres, NIP, geo, miejscowości | `src/config/site.ts` |
+| Zdjęcia realizacji (pliki) + ich opisy | `src/assets/realizacje/` + `src/data/photos.ts` |
 | Treść usług + FAQ każdej usługi | `src/data/services.ts` |
 | Strony miast | `src/data/areas.ts` |
 | Opinie, FAQ strony głównej | `src/data/content.ts` |
@@ -22,6 +23,8 @@ npm run build    # gotowa strona w dist/
 | Schema.org (Plumber, Service, FAQPage, Breadcrumb) | `src/lib/schema.ts` |
 | robots.txt (wpuszcza boty AI), llms.txt | `src/pages/robots.txt.ts`, `src/pages/llms.txt.ts` |
 | Przekierowania 301 ze starego WP, nagłówki | `public/_redirects`, `public/_headers` |
+
+Nowe zdjęcie = wrzuć .jpg do `src/assets/realizacje/` (może być prosto z telefonu, strona sama je zmniejszy) i dopisz opis w `photos.ts`.
 
 Nowa usługa = nowy obiekt w `services.ts` – strona, menu w stopce, schema, llms.txt i sitemap generują się same.
 

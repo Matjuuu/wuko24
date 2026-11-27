@@ -40,9 +40,7 @@ export const site = {
   // TODO: dopisz miejscowości, do których faktycznie jeździcie (tylko prawdziwe!)
   nearbyTowns: [] as string[],
 
-  // Zdjęcia realizacji: wrzuć pliki do public/images/realizacje/ i dopisz je tutaj.
-  // Zdjęcia z obecnej strony: wp-content/uploads/2023/07 i 2023/08 na starym WordPressie.
-  photos: [] as { src: string; alt: string }[],
+  // Zdjęcia realizacji: src/assets/realizacje/ + opisy w src/data/photos.ts
 };
 
 export type Site = typeof site;

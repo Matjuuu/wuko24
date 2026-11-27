@@ -28,17 +28,17 @@ const nav = [
 </header>
 
 <style>
-  .hdr { background: var(--steel); color: #fff; position: sticky; top: 0; z-index: 20; }
+  .hdr { background: #fff; color: var(--steel); position: sticky; top: 0; z-index: 20; border-bottom: 1px solid var(--line); }
   .hdr-in { display: flex; align-items: center; gap: 24px; min-height: 64px; }
-  .logo { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; margin-right: auto; }
+  .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; margin-right: auto; color: var(--steel); }
   .logo svg { width: 38px; height: 38px; flex: none; }
   .logo span { display: flex; flex-direction: column; line-height: 1.1; }
   .logo strong { font-variation-settings: 'wdth' 72; font-size: 1.25rem; font-weight: 800; }
-  .logo small { font-size: 0.8rem; color: #a9bcc7; }
+  .logo small { font-size: 0.8rem; color: var(--muted); }
   nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; max-width: none; }
   nav li { margin: 0; }
-  nav a { color: #dce6eb; text-decoration: none; padding: 8px 10px; border-radius: 4px; font-weight: 600; font-size: 0.95rem; }
-  nav a:hover, nav a[aria-current='page'] { color: #fff; background: var(--steel-2); }
+  nav a { color: var(--steel-2); text-decoration: none; padding: 8px 10px; border-radius: 4px; font-weight: 600; font-size: 0.95rem; }
+  nav a:hover, nav a[aria-current='page'] { color: var(--ink); background: var(--tint); }
   .hdr-call { padding: 0.6em 1em; }
   @media (max-width: 899px) {
     nav, .hdr-call { display: none; }

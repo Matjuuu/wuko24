@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import CallBlock from '../components/CallBlock.astro';
 import PhoneIcon from '../components/PhoneIcon.astro';
+import Gallery from '../components/Gallery.astro';
 import { site } from '../config/site';
 import { services } from '../data/services';
 import { areas } from '../data/areas';
@@ -71,7 +72,7 @@ const triage = [
 
   <hr class="pipe" />
 
-  <section class="section section-white">
+  <section class="section section-tint">
     <div class="wrap wuko">
       <div class="prose">
         <h2>Jak działa czyszczenie WUKO</h2>
@@ -117,18 +118,9 @@ const triage = [
     </div>
   </section>
 
-  {site.photos.length > 0 && (
-    <section class="section section-white">
-      <div class="wrap">
-        <h2>Nasze realizacje</h2>
-        <div class="photos">
-          {site.photos.map((p) => <img src={p.src} alt={p.alt} loading="lazy" width="600" height="400" />)}
-        </div>
-      </div>
-    </section>
-  )}
+  <Gallery />
 
-  <section class="section section-white">
+  <section class="section">
     <div class="wrap areas">
       <div class="prose">
         <h2>Gdzie dojeżdżamy</h2>
@@ -144,7 +136,7 @@ const triage = [
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section-tint">
     <div class="wrap"><Faq items={homeFaq} /></div>
   </section>
 
@@ -152,31 +144,33 @@ const triage = [
 </Base>
 
 <style>
-  .hero { background: var(--steel); color: #fff; padding: clamp(32px, 6vw, 72px) 0 clamp(40px, 7vw, 88px); }
+  .hero { background: var(--sky); color: var(--ink); padding: clamp(32px, 6vw, 72px) 0 clamp(40px, 7vw, 88px); }
   .hero-grid { display: grid; gap: 40px; }
   @media (min-width: 980px) { .hero-grid { grid-template-columns: 1.45fr 1fr; align-items: end; } }
-  .hero-pre { color: #b9cbd4; font-size: var(--s1); margin-bottom: 0.6em; }
-  .hero h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); max-width: 22ch; margin-bottom: 0.4em; }
+  .hero-pre { color: var(--steel-2); font-size: var(--s1); margin-bottom: 0.6em; }
+  .hero h1 { color: var(--steel); font-size: clamp(1.9rem, 4.4vw, 3rem); max-width: 22ch; margin-bottom: 0.4em; }
   .hero-phone {
     display: inline-flex; align-items: center; gap: 0.18em;
-    color: var(--hivis); text-decoration: none;
+    color: var(--ink); background: var(--hivis); text-decoration: none;
+    padding: 0.1em 0.28em 0.12em 0.2em; border-radius: 0.14em;
+    box-shadow: 0 0.06em 0 #d9a400;
     font-size: var(--s5); font-weight: 900; font-variation-settings: 'wdth' 62;
     line-height: 0.95; letter-spacing: -0.02em; white-space: nowrap;
     margin: 0.05em 0 0.2em;
   }
   .hero-phone :global(svg) { width: 0.62em; height: 0.62em; stroke-width: 2.6; }
-  .hero-phone:hover { color: #ffd65c; }
+  .hero-phone:hover { color: var(--ink); background: #ffd65c; }
   .hero-phone:hover span { text-decoration: underline; text-decoration-thickness: 0.06em; text-underline-offset: 0.08em; }
-  .hero-note { color: #cfdbe1; }
-  .hero-note a { color: #fff; font-weight: 700; }
+  .hero-note { color: var(--muted); margin-top: 0.4em; }
+  .hero-note a { color: var(--steel); font-weight: 700; }
 
-  .triage { background: #0f2531; border-radius: var(--radius); padding: 20px 20px 8px; }
-  .triage h2 { font-size: var(--s2); margin: 0 0 0.4em; }
+  .triage { background: #fff; border-radius: 10px; padding: 20px 20px 8px; box-shadow: 0 1px 0 var(--line), 0 12px 30px -18px rgb(22 48 63 / 0.35); }
+  .triage h2 { font-size: var(--s2); margin: 0 0 0.4em; color: var(--steel); }
   .triage ul { list-style: none; padding: 0; margin: 0; }
-  .triage li { margin: 0; border-top: 1px solid #23404f; }
-  .triage a { display: flex; flex-direction: column; padding: 12px 0; text-decoration: none; color: #fff; }
+  .triage li { margin: 0; border-top: 1px solid var(--line); }
+  .triage a { display: flex; flex-direction: column; padding: 12px 0; text-decoration: none; color: var(--ink); }
   .t-q { font-weight: 600; }
-  .t-a { color: var(--hivis); font-size: var(--s-1); }
+  .t-a { color: var(--steel-2); font-size: var(--s-1); font-weight: 600; }
   .triage a:hover .t-q { text-decoration: underline; }
 
   .svc { list-style: none; padding: 0; margin: 2em 0 0; max-width: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); border-top: 2px solid var(--steel); }
@@ -196,9 +190,6 @@ const triage = [
   blockquote { break-inside: avoid; margin: 0 0 28px; padding: 0 0 0 18px; border-left: 4px solid var(--hivis); }
   blockquote p { margin-bottom: 0.4em; }
   blockquote footer { font-size: var(--s-1); color: var(--muted); }
-
-  .photos { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
-  .photos img { border-radius: var(--radius); aspect-ratio: 3 / 2; object-fit: cover; }
 
   .areas h2 { margin-top: 0; }
   .area-links { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 12px; }

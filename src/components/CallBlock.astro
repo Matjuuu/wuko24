@@ -4,14 +4,14 @@ import PhoneIcon from './PhoneIcon.astro';
 interface Props { heading?: string; text?: string }
 const { heading = 'Masz awarię? Zadzwoń teraz', text = 'Odbieramy całą dobę. Opisz problem, a powiemy, kiedy przyjedziemy i ile to mniej więcej kosztuje.' } = Astro.props;
 ---
-<section class="section section-steel cta">
+<section class="section section-hivis cta">
   <div class="wrap cta-in">
     <div>
       <h2>{heading}</h2>
       <p class="muted">{text}</p>
     </div>
     <div class="cta-actions">
-      <a class="btn btn-call big" href={`tel:${site.phones.main.tel}`}><PhoneIcon />{site.phones.main.display}</a>
+      <a class="btn btn-dark big" href={`tel:${site.phones.main.tel}`}><PhoneIcon />{site.phones.main.display}</a>
       <a class="btn btn-line" href={`tel:${site.phones.second.tel}`}>WUKO: {site.phones.second.display}</a>
     </div>
   </div>

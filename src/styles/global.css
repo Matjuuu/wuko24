@@ -4,7 +4,9 @@
   --steel: #16303f;      /* głęboki stalowy granat – kolor rur i auta */
   --steel-2: #24475b;
   --hivis: #ffc72c;      /* odblaskowy żółty, jak kamizelka i oznakowanie wozu */
-  --paper: #f5f7f7;      /* chłodna, prawie biała */
+  --paper: #ffffff;
+  --tint: #eef6fb;       /* jasny błękit wody – tło co drugiej sekcji */
+  --sky: #dff0fa;        /* mocniejszy błękit – tło nagłówka strony głównej */
   --ink: #102029;
   --muted: #4d6170;
   --line: #d5dde2;
@@ -20,7 +22,7 @@
   --s2: 1.6rem;
   --s3: clamp(1.9rem, 4.2vw, 2.6rem);
   --s4: clamp(2.4rem, 6.5vw, 4.2rem);
-  --s5: clamp(3.2rem, 13vw, 8.5rem);
+  --s5: clamp(3.2rem, 13vw, 7rem);
 
   --measure: 68ch;
   --gutter: clamp(16px, 4vw, 40px);
@@ -82,15 +84,17 @@ li::marker { color: var(--steel-2); }
 .btn-call { background: var(--hivis); color: var(--ink); }
 .btn-call:hover { background: #ffd65c; color: var(--ink); }
 .btn-line { border-color: currentColor; color: inherit; }
-.btn-line:hover { color: inherit; background: rgb(255 255 255 / 0.08); }
+.btn-line:hover { color: inherit; background: rgb(255 255 255 / 0.35); }
+.btn-dark { background: var(--steel); color: #fff; }
+.btn-dark:hover { background: var(--steel-2); color: #fff; }
 
 /* Sekcje */
 .section { padding: clamp(48px, 8vw, 96px) 0; }
 .section > .wrap > h2:first-child { margin-top: 0; }
-.section-steel { background: var(--steel); color: #e9f0f3; }
-.section-steel a { color: #fff; }
-.section-steel .muted { color: #a9bcc7; }
-.section-white { background: #fff; border-block: 1px solid var(--line); }
+.section-hivis { background: var(--hivis); color: var(--ink); }
+.section-hivis a:not(.btn) { color: var(--ink); }
+.section-hivis .muted { color: #3b3418; }
+.section-tint { background: var(--tint); }
 
 /* "Rura" – jedyny powtarzalny motyw: gruby przewód z kielichem */
 .pipe { height: 10px; background: var(--steel); position: relative; border-radius: 5px; margin: 0; border: 0; }
@@ -98,7 +102,7 @@ li::marker { color: var(--steel-2); }
 .pipe::before { left: 18%; } .pipe::after { left: 64%; }
 
 /* Szybkie fakty – czytelne dla ludzi, łatwe do zacytowania przez AI */
-.facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.5em 1.5em; margin: 1.5em 0 0; padding: 1.25em 1.4em; background: #fff; border-left: 6px solid var(--hivis); border-radius: 0 var(--radius) var(--radius) 0; max-width: var(--measure); }
+.facts { display: grid; grid-template-columns: max-content 1fr; gap: 0.5em 1.5em; margin: 1.5em 0 0; padding: 1.25em 1.4em; background: var(--tint); border-left: 6px solid var(--hivis); border-radius: 0 var(--radius) var(--radius) 0; max-width: var(--measure); }
 .facts dt { font-weight: 700; }
 .facts dd { margin: 0; }
 @media (max-width: 520px) { .facts { grid-template-columns: 1fr; gap: 0.1em; } .facts dd { margin-bottom: 0.6em; } }
